@@ -2,7 +2,7 @@
 
 Standalone symbolic verification, real-data analysis, and figure/table reproduction code accompanying:
 
-> **G. Abellán**, *"Information Geometry of the Finite-Horizon Modified Omori–Utsu Manifold: Singular Boundary-Layer Curvature, Dual Connections, and Geodesic Analysis of Earthquake Sequences"* (submitted to *Information Geometry*, Springer).
+> **G. Abellán**, *"Information Geometry of the Finite-Horizon Modified Omori–Utsu Manifold: Singular Boundary-Layer Curvature, Dual Connections, and Geodesic Analysis of Earthquake Sequences"*.
 
 ## Repository Structure
 
